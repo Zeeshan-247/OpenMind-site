@@ -65,11 +65,6 @@ export function Footer() {
                 Privacy Policy
               </Link>
             </li>
-            <li>
-              <Link href="/404" className="hover:text-white">
-                404
-              </Link>
-            </li>
           </ul>
         </div>
       </div>

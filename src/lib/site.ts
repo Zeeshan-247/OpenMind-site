@@ -4,7 +4,7 @@ export const site = {
   tagline: "Technical problem-solving studio",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://openmind.example", // PLACEHOLDER
   email: "info@openmind.com",
-  country: "Pakistan",
+  country: "Worldwide",
 } as const;
 
 export const nav = {
