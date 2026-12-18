@@ -1,0 +1,92 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-canvas font-sans text-ink antialiased;
+  }
+  :focus-visible {
+    outline: 2px solid #4338ca;
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+  .on-dark :focus-visible {
+    outline-color: #a5b4fc;
+  }
+  ::selection {
+    background: #c7d2fe;
+    color: #0f172a;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-page px-5 sm:px-8;
+  }
+  .eyebrow {
+    @apply font-mono text-xs font-medium uppercase tracking-[0.14em] text-accent;
+  }
+  .on-dark .eyebrow {
+    @apply text-accent-light;
+  }
+  .card {
+    @apply rounded-2xl border border-line bg-white;
+  }
+  .badge-illustrative {
+    @apply inline-flex items-center rounded-full border border-amber-300 bg-amber-50 px-2.5 py-0.5 font-mono text-[11px] font-medium uppercase tracking-wider text-amber-900;
+  }
+}
+
+/* Scroll reveal: content stays visible without JS (see <noscript> in layout) and under reduced motion */
+.reveal {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.reveal.is-in {
+  opacity: 1;
+  transform: none;
+}
+
+/* Guarantees marquee */
+.marquee {
+  overflow: hidden;
+}
+.marquee__inner {
+  display: flex;
+  width: max-content;
+  animation: marquee 48s linear infinite;
+}
+.marquee:hover .marquee__inner,
+.marquee:focus-within .marquee__inner {
+  animation-play-state: paused;
+}
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .marquee__inner {
+    animation: none;
+    width: auto;
+    flex-wrap: wrap;
+  }
+  .marquee__dup {
+    display: none;
+  }
+}
