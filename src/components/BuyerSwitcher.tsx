@@ -11,7 +11,7 @@ export function BuyerSwitcher() {
 
   return (
     <div className="card overflow-hidden shadow-sm">
-      <div className="border-b border-line bg-white p-3">
+      <div className="border-b border-line bg-surface p-3">
         <p className="px-2 pb-2 font-mono text-[11px] uppercase tracking-[0.14em] text-muted">I am a…</p>
         <TabList
           items={personas.map((x) => ({ id: x.id, label: x.label }))}
@@ -24,7 +24,7 @@ export function BuyerSwitcher() {
             `rounded-full border px-3.5 py-2 text-sm font-semibold transition-colors ${
               a
                 ? "border-accent bg-accent text-white"
-                : "border-line bg-white text-ink hover:border-ink/40"
+                : "border-line bg-surface text-ink hover:border-ink/40"
             }`
           }
         />

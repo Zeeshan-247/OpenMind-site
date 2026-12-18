@@ -3,15 +3,47 @@
 @tailwind utilities;
 
 @layer base {
+  :root {
+    /* Light theme (default) */
+    --c-canvas: 248 250 252;
+    --c-ink: 15 23 42;
+    --c-muted: 71 85 105;
+    --c-line: 226 232 240;
+    --c-surface: 255 255 255;
+    --c-raised: 241 245 249;
+    --c-accent: 67 56 202;
+    --c-accent-soft: 238 242 255;
+    --c-success: 21 128 61;
+    --c-warning: 180 83 9;
+    --c-danger: 185 28 28;
+    color-scheme: light;
+  }
+
+  .dark {
+    --c-canvas: 2 6 23;
+    --c-ink: 226 232 240;
+    --c-muted: 148 163 184;
+    --c-line: 30 41 59;
+    --c-surface: 15 23 42;
+    --c-raised: 22 32 51;
+    --c-accent: 129 140 248;
+    --c-accent-soft: 30 27 75;
+    --c-success: 74 222 128;
+    --c-warning: 251 191 36;
+    --c-danger: 248 113 113;
+    color-scheme: dark;
+  }
+
   html {
     scroll-behavior: smooth;
     -webkit-text-size-adjust: 100%;
   }
   body {
     @apply bg-canvas font-sans text-ink antialiased;
+    transition: background-color 0.25s ease, color 0.25s ease;
   }
   :focus-visible {
-    outline: 2px solid #4338ca;
+    outline: 2px solid rgb(var(--c-accent));
     outline-offset: 3px;
     border-radius: 4px;
   }
@@ -35,10 +67,10 @@
     @apply text-accent-light;
   }
   .card {
-    @apply rounded-2xl border border-line bg-white;
+    @apply rounded-2xl border border-line bg-surface;
   }
   .badge-illustrative {
-    @apply inline-flex items-center rounded-full border border-amber-300 bg-amber-50 px-2.5 py-0.5 font-mono text-[11px] font-medium uppercase tracking-wider text-amber-900;
+    @apply inline-flex items-center rounded-full border border-warning/40 bg-warning/10 px-2.5 py-0.5 font-mono text-[11px] font-medium uppercase tracking-wider text-warning;
   }
 }
 

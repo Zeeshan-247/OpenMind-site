@@ -3,6 +3,7 @@ import { Hero } from "@/components/Hero";
 import { TrustStrip } from "@/components/TrustStrip";
 import { CapabilitiesGrid } from "@/components/CapabilitiesGrid";
 import { TeardownSection } from "@/components/TeardownSection";
+import { TemplatesVsCustom } from "@/components/TemplatesVsCustom";
 import { CaseStudiesSection, EngagementModels } from "@/components/Sections";
 import { DeliveryMethod } from "@/components/DeliveryMethod";
 import { IntakeForm } from "@/components/IntakeForm";
@@ -16,6 +17,7 @@ export default function HomePage() {
       <TrustStrip />
       <CapabilitiesGrid />
       <TeardownSection />
+      <TemplatesVsCustom />
       <EngagementModels />
       <CaseStudiesSection />
       <DeliveryMethod />

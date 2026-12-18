@@ -5,15 +5,13 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { nav } from "@/lib/site";
 import { track } from "@/lib/analytics";
+import { Logo } from "./Logo";
+import { ThemeToggle } from "./ThemeToggle";
 
 function BrandMark() {
   return (
     <Link href="/" className="flex items-center gap-2.5" aria-label="Openmind home">
-      <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true">
-        <rect width="28" height="28" rx="7" fill="#0F172A" />
-        <circle cx="14" cy="14" r="6.5" fill="none" stroke="#fff" strokeWidth="2" />
-        <circle cx="14" cy="14" r="2.2" fill="#A5B4FC" />
-      </svg>
+      <Logo />
       <span className="text-lg font-extrabold tracking-tight">Openmind</span>
     </Link>
   );
@@ -48,7 +46,7 @@ export function Header() {
     }`;
 
   return (
-    <header className="sticky top-0 z-40 border-b border-line bg-canvas/90 backdrop-blur">
+    <header className="sticky top-0 z-40 border-b border-line bg-canvas/90 backdrop-blur transition-colors">
       <a
         href="#main"
         className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-3 focus:z-50 focus:rounded-md focus:bg-ink focus:px-4 focus:py-2 focus:text-white"
@@ -97,7 +95,7 @@ export function Header() {
             {menuOpen && (
               <ul
                 id="services-menu"
-                className="absolute left-0 top-full z-50 mt-2 w-64 rounded-xl border border-line bg-white p-2 shadow-lg"
+                className="absolute left-0 top-full z-50 mt-2 w-64 rounded-xl border border-line bg-surface p-2 shadow-lg"
               >
                 {nav.services.map((s) => (
                   <li key={s.href}>
@@ -120,6 +118,7 @@ export function Header() {
         </nav>
 
         <div className="flex items-center gap-2">
+          <ThemeToggle />
           <Link
             href="/contact"
             onClick={() => track("cta_click", { location: "header", label: "Scope Your Problem" })}

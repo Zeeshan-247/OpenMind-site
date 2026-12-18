@@ -12,7 +12,7 @@ export function TrustStrip() {
           {Array.from({ length: 6 }).map((_, i) => (
             <li
               key={i}
-              className="flex h-16 items-center justify-center rounded-xl border border-dashed border-slate-300 bg-white px-3 text-center font-mono text-[11px] leading-tight text-muted"
+              className="flex h-16 items-center justify-center rounded-xl border border-dashed border-line bg-surface px-3 text-center font-mono text-[11px] leading-tight text-muted"
             >
               Verified partner logo slot {i + 1} — replace
             </li>
@@ -27,7 +27,7 @@ export function TrustStrip() {
         </h3>
         <ul className="mt-3 flex flex-wrap gap-2">
           {industries.map((x) => (
-            <li key={x} className="rounded-full border border-line bg-white px-4 py-2 text-sm font-medium">
+            <li key={x} className="rounded-full border border-line bg-surface px-4 py-2 text-sm font-medium transition-colors hover:border-accent/50">
               {x}
             </li>
           ))}

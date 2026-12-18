@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { guarantees } from "@/lib/content";
 import { BuyerSwitcher } from "./BuyerSwitcher";
 import { CtaLink } from "./CtaLink";
@@ -30,7 +31,11 @@ export function Hero() {
             </CtaLink>
           </div>
           <p className="mt-6 text-sm text-muted">
-            Not a fit for cheap brochure sites, unvetted CV dumps or black-hat scraping.
+            Not a website template from a marketplace, a cheap brochure site or an unvetted CV dump —{" "}
+            <Link href="/#not-a-template" className="font-semibold text-accent underline">
+              here&apos;s why that matters
+            </Link>
+            .
           </p>
         </div>
         <BuyerSwitcher />

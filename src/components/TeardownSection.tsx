@@ -4,7 +4,11 @@ import { CtaLink } from "./CtaLink";
 
 export function TeardownSection({ showLink = true }: { showLink?: boolean }) {
   return (
-    <section id="engineering-proof" aria-labelledby="proof-heading" className="on-dark bg-night py-16 text-white sm:py-24">
+    <section
+      id="engineering-proof"
+      aria-labelledby="proof-heading"
+      className="on-dark border-y border-night-line bg-night py-16 text-white sm:py-24 dark:border-ink/40"
+    >
       <div className="container-page">
         <SectionHeading
           dark

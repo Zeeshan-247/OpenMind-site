@@ -57,9 +57,9 @@ export function IntakeForm({ defaultTrack = "unsure", persona }: { defaultTrack?
     );
   }
 
-  const field = "mt-1.5 w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm focus:border-accent";
+  const field = "mt-1.5 w-full rounded-xl border border-line bg-surface px-4 py-3 text-sm focus:border-accent";
   const label = "block text-sm font-semibold";
-  const err = "mt-1.5 text-sm text-red-700";
+  const err = "mt-1.5 text-sm text-danger";
 
   return (
     <form
@@ -174,7 +174,7 @@ export function IntakeForm({ defaultTrack = "unsure", persona }: { defaultTrack?
         {status === "submitting" ? "Sending…" : "Send for scoping"}
       </button>
 
-      <p role="alert" className={`text-sm text-red-700 ${status === "error" ? "" : "hidden"}`}>
+      <p role="alert" className={`text-sm text-danger ${status === "error" ? "" : "hidden"}`}>
         Something went wrong sending your brief. Please try again or email us directly.
       </p>
       <p className="text-xs text-muted">

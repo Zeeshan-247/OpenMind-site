@@ -17,7 +17,7 @@ export function Marquee({ items }: { items: string[] }) {
   );
 
   return (
-    <section aria-label="Operational guarantees" className="marquee border-y border-line bg-white">
+    <section aria-label="Operational guarantees" className="marquee border-y border-line bg-surface">
       <div className="marquee__inner">
         {list(false)}
         {list(true)}

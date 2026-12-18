@@ -6,7 +6,7 @@ export default function PrivacyPage() {
   return (
     <article className="container-page max-w-3xl py-16 sm:py-20">
       <h1 className="text-h2 font-extrabold">Privacy Policy</h1>
-      <p className="mt-4 rounded-xl border border-amber-300 bg-amber-50 p-4 text-sm text-amber-900">
+      <p className="mt-4 rounded-xl border border-warning/40 bg-warning/10 p-4 text-sm text-warning">
         TEMPLATE PLACEHOLDER — this text is not a legal policy. Have it written or reviewed by qualified counsel before launch.
       </p>
       <div className="mt-8 space-y-4 leading-relaxed text-muted">

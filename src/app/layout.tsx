@@ -21,12 +21,25 @@ export const metadata: Metadata = {
     description:
       "Scoped, tested, handed-off delivery across AI/ML, data, web and DevOps.",
   },
+  icons: {
+    icon: "data:image/svg+xml," + encodeURIComponent(
+      `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#0F172A"/><path d="M10 22v-4.2a6.4 6.4 0 1 1 10.4-5l3.1 3.1-3.1 1.1V22" fill="none" stroke="#F8FAFC" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="21" cy="10.5" r="2.1" fill="#818CF8"/></svg>`
+    ),
+  },
   robots: { index: true, follow: true },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
+      <head>
+        {/* Sets the theme class before first paint to avoid a flash of the wrong theme */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `(function(){try{var t=localStorage.getItem("openmind-theme");if(t==="dark"||t==="light"){document.documentElement.classList.toggle("dark",t==="dark");return}}catch(e){}document.documentElement.classList.remove("dark")})();`,
+          }}
+        />
+      </head>
       <body>
         <noscript>
           <style>{`.reveal{opacity:1!important;transform:none!important}`}</style>
