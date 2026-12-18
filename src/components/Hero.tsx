@@ -14,7 +14,7 @@ export function Hero() {
             Hard technical problems, scoped, proven and handed off.
           </h1>
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted">
-            Openmind is a technical problem-solving studio. We take on AI/ML, data, web and DevOps problems
+            OpenMind is a technical problem-solving studio. We take on AI/ML, data, web and DevOps problems
             with a written scope, tested architecture and a handoff your team can run without us.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">

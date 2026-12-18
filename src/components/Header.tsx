@@ -10,9 +10,9 @@ import { ThemeToggle } from "./ThemeToggle";
 
 function BrandMark() {
   return (
-    <Link href="/" className="flex items-center gap-2.5" aria-label="Openmind home">
+    <Link href="/" className="flex items-center gap-2.5" aria-label="OpenMind home">
       <Logo />
-      <span className="text-lg font-extrabold tracking-tight">Openmind</span>
+      <span className="text-lg font-extrabold tracking-tight">OpenMind</span>
     </Link>
   );
 }

@@ -4,7 +4,7 @@ import { CtaLink } from "@/components/CtaLink";
 
 export const metadata: Metadata = {
   title: "Case Studies",
-  description: "Challenge, solution and outcome — illustrative, sanitized examples of how Openmind frames and delivers work.",
+  description: "Challenge, solution and outcome — illustrative, sanitized examples of how OpenMind frames and delivers work.",
 };
 
 export default function CaseStudiesPage() {

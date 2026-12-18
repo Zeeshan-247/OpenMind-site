@@ -4,7 +4,7 @@ import { CtaLink } from "@/components/CtaLink";
 
 export const metadata: Metadata = {
   title: "About",
-  description: "Openmind is a problem-first delivery partner. How we work, who we serve and what we won't take on.",
+  description: "OpenMind is a problem-first delivery partner. How we work, who we serve and what we won't take on.",
 };
 
 export default function AboutPage() {
@@ -14,7 +14,7 @@ export default function AboutPage() {
         <p className="eyebrow">About</p>
         <h1 className="mt-3 max-w-3xl text-display font-extrabold">A delivery partner, not a catalog.</h1>
         <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted">
-          Openmind starts with the problem. We scope it in writing, prove the risky parts, and hand over work your team can
+          OpenMind starts with the problem. We scope it in writing, prove the risky parts, and hand over work your team can
           run. We are not a resume marketplace or a body-shop.
         </p>
       </section>

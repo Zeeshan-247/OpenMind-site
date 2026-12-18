@@ -61,7 +61,7 @@ export function TemplatesVsCustom() {
                   A bought template
                 </th>
                 <th scope="col" className="px-5 py-4 font-mono text-xs font-medium uppercase tracking-[0.12em] text-accent">
-                  Openmind build
+                  OpenMind build
                 </th>
               </tr>
             </thead>

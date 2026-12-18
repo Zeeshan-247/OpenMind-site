@@ -1,12 +1,10 @@
 // Site-wide constants. Every value marked PLACEHOLDER must be replaced before launch (see README.md).
 export const site = {
-  name: "Openmind",
+  name: "OpenMind",
   tagline: "Technical problem-solving studio",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://openmind.example", // PLACEHOLDER
-  email: "hello@openmind.example", // PLACEHOLDER
-  phone: "[Phone number — replace]", // PLACEHOLDER
-  location: "[City, Country — replace]", // PLACEHOLDER
-  hours: "[Response window — replace]", // PLACEHOLDER
+  email: "info@openmind.com",
+  country: "Pakistan",
 } as const;
 
 export const nav = {

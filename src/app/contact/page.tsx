@@ -4,7 +4,7 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: "Scope your problem with Openmind: short intake form and direct contact details.",
+  description: "Scope your problem with OpenMind: short intake form and direct contact details.",
 };
 
 type SP = Promise<{ track?: string; persona?: string }>;
@@ -27,9 +27,7 @@ export default async function ContactPage({ searchParams }: { searchParams: SP }
               {site.email}
             </a>
           </p>
-          <p>{site.phone}</p>
-          <p>{site.location}</p>
-          <p className="text-muted">{site.hours}</p>
+          <p className="text-muted">{site.country}</p>
         </aside>
       </div>
     </section>

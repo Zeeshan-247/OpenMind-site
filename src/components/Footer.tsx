@@ -10,7 +10,7 @@ export function Footer() {
       <div className="container-page py-16">
         <div className="grid gap-12 md:grid-cols-5">
           <div className="md:col-span-2">
-            <p className="text-xl font-extrabold">Openmind</p>
+            <p className="text-xl font-extrabold">OpenMind</p>
             <p className="mt-3 max-w-sm text-sm leading-relaxed text-slate-300">
               A problem-first delivery partner for AI/ML, data, web and DevOps. We scope the problem, prove the
               architecture, and hand over something your team can run.
@@ -53,14 +53,12 @@ export function Footer() {
                   {site.email}
                 </a>
               </p>
-              <p>{site.phone}</p>
-              <p>{site.location}</p>
-              <p>{site.hours}</p>
+              <p>{site.country}</p>
             </address>
           </div>
         </div>
         <div className="mt-14 flex flex-col gap-3 border-t border-night-line pt-6 text-sm text-slate-400 sm:flex-row sm:items-center sm:justify-between">
-          <p>© {new Date().getFullYear()} Openmind. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} OpenMind. All rights reserved.</p>
           <ul className="flex gap-5">
             <li>
               <Link href="/privacy" className="hover:text-white">
