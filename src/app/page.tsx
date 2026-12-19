@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { Hero } from "@/components/Hero";
-import { TrustStrip } from "@/components/TrustStrip";
 import { CapabilitiesGrid } from "@/components/CapabilitiesGrid";
 import { TeardownSection } from "@/components/TeardownSection";
 import { TemplatesVsCustom } from "@/components/TemplatesVsCustom";
@@ -14,7 +13,6 @@ export default function HomePage() {
   return (
     <>
       <Hero />
-      <TrustStrip />
       <CapabilitiesGrid />
       <TeardownSection />
       <TemplatesVsCustom />
