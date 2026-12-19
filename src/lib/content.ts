@@ -233,7 +233,6 @@ export type Track = {
   name: string;
   bestFor: string;
   youGet: string[];
-  shape: string;
 };
 
 export const tracks: Track[] = [
@@ -246,7 +245,6 @@ export const tracks: Track[] = [
       "Target architecture with trade-offs",
       "A scoped, sequenced build plan",
     ],
-    shape: "Short, time-boxed. [Duration — confirm]",
   },
   {
     id: "build",
@@ -257,7 +255,6 @@ export const tracks: Track[] = [
       "Tested code in your repository",
       "Runbook and handoff session",
     ],
-    shape: "Fixed deliverables, milestone-based. [Terms — confirm]",
   },
   {
     id: "pod",
@@ -268,7 +265,6 @@ export const tracks: Track[] = [
       "Weekly written status and planning cadence",
       "Capacity you can adjust with notice",
     ],
-    shape: "Ongoing, monthly review. [Terms — confirm]",
   },
 ];
 

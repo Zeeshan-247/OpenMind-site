@@ -29,7 +29,6 @@ export function EngagementModels() {
                   </li>
                 ))}
               </ul>
-              <p className="mt-4 font-mono text-xs text-muted">{t.shape}</p>
               <Link
                 href={`/contact?track=${t.id}`}
                 className="mt-auto pt-6 text-sm font-semibold text-accent hover:underline"
