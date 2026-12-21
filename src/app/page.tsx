@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { Hero } from "@/components/Hero";
 import { CapabilitiesGrid } from "@/components/CapabilitiesGrid";
-import { TeardownSection } from "@/components/TeardownSection";
 import { TemplatesVsCustom } from "@/components/TemplatesVsCustom";
 import { CaseStudiesSection, EngagementModels } from "@/components/Sections";
 import { DeliveryMethod } from "@/components/DeliveryMethod";
@@ -14,7 +13,6 @@ export default function HomePage() {
     <>
       <Hero />
       <CapabilitiesGrid />
-      <TeardownSection />
       <TemplatesVsCustom />
       <EngagementModels />
       <CaseStudiesSection />
