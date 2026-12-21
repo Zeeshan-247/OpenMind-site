@@ -3,7 +3,7 @@ export const site = {
   name: "OpenMind",
   tagline: "Technical problem-solving studio",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://openmind.example", // PLACEHOLDER
-  email: "info@openmind.com",
+  email: "dept.openmind@gmail.com",
   country: "Worldwide",
 } as const;
 

@@ -42,8 +42,8 @@ export default function PrivacyPage() {
             <div>
               <dt className="inline font-semibold text-ink">Privacy contact: </dt>
               <dd className="inline">
-                <a href="mailto:info@openmind.com" className="text-accent underline">
-                  info@openmind.com
+                <a href="mailto:dept.openmind@gmail.com" className="text-accent underline">
+                  dept.openmind@gmail.com
                 </a>
               </dd>
             </div>
@@ -135,8 +135,8 @@ export default function PrivacyPage() {
           </ul>
           <p className="mt-4">
             To exercise any of these rights, email us at{" "}
-            <a href="mailto:info@openmind.com" className="text-accent underline">
-              info@openmind.com
+            <a href="mailto:dept.openmind@gmail.com" className="text-accent underline">
+              dept.openmind@gmail.com
             </a>
             . We aim to respond to verified requests within 15–30 days.
           </p>
